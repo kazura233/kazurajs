@@ -43,9 +43,9 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "dependencies": {
-    "@rollup/pluginutils": "^5.5.1",
+    "@rollup/pluginutils": "^5.6.0",
     "@types/eslint": "^8.56.12",
-    "rollup": "^4.68.8"
+    "rollup": "^4.69.3"
   },
   "devDependencies": {
     "komekko": "workspace:*",

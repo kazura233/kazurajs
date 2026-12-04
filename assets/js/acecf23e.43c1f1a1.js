@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkwebsite)?globalThis.webpackChunkwebsite:globalThis.webpackChunkwebsite=[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/kazurajs/blog","blogTitle":"Blog","authorsListPath":"/kazurajs/blog/authors"}')}}]);

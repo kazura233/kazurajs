@@ -360,21 +360,6 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
 
-  packages/idb:
-    devDependencies:
-      komekko:
-        specifier: workspace:*
-        version: link:../komekko
-      rimraf:
-        specifier: ^6.1.4
-        version: 6.1.4
-      tslib:
-        specifier: ^2.9.1
-        version: 2.9.1
-      typescript:
-        specifier: ^7.0.2
-        version: 7.0.2
-
   packages/komekko:
     dependencies:
       '@rollup/plugin-alias':

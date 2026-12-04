@@ -34,7 +34,7 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "@nestjs/common": "^11.1.6"
+    "@nestjs/common": "^12.6.3"
   },
   "npmName": "@kazura/nestjs-redis",
   "publishConfig": {

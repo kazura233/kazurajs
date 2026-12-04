@@ -6,5 +6,9 @@ packages:
   - packages/react-store/example
   - packages/build-test/*
 
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  '@swc/core': true
+  core-js: true
+  esbuild: true
+  fsevents: true
+  protobufjs: true

@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@nestjs/common": "^11.2.12",
-    "ioredis": "^5.11.1",
+    "ioredis": "^6.1.1",
     "uuid": "^14.0.3",
     "typescript": "^5.9.3"
   },

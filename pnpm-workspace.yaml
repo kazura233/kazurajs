@@ -12,3 +12,6 @@ allowBuilds:
   esbuild: true
   fsevents: true
   protobufjs: true
+
+minimumReleaseAgeExclude:
+  - '@rollup/plugin-alias@6.1.0'

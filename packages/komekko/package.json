@@ -43,6 +43,7 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-replace": "^6.0.3",
     "@rollup/pluginutils": "^5.6.0",
+    "@typescript/typescript6": "^6.0.2",
     "citty": "^0.2.2",
     "debug": "^4.4.3",
     "defu": "^6.1.7",

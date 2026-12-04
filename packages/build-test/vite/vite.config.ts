@@ -6,8 +6,8 @@ export default defineConfig({
     minify: false,
     rollupOptions: {
       input: {
-        'web-util': resolve(__dirname, './src/web-util.html'),
-        'web-crypto': resolve(__dirname, './src/web-crypto.html'),
+        'web-util': resolve(import.meta.dirname, './src/web-util.html'),
+        'web-crypto': resolve(import.meta.dirname, './src/web-crypto.html'),
       },
     },
   },

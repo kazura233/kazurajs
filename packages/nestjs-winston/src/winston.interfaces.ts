@@ -1,6 +1,5 @@
 import { Logger, LoggerOptions } from 'winston';
-import { ModuleMetadata } from '@nestjs/common/interfaces';
-import { Type } from '@nestjs/common';
+import type { ModuleMetadata, Type } from '@nestjs/common';
 
 export interface WinstonOptionsFactory {
   createWinstonModuleOptions():

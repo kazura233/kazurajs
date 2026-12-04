@@ -1,10 +1,11 @@
 import json from '@rollup/plugin-json'
 import resolve from '@rollup/plugin-node-resolve'
 import typescript from 'rollup-plugin-typescript2'
+import ts from '@typescript/typescript6'
 import commonjs from '@rollup/plugin-commonjs'
 import { defineConfig } from 'rollup'
 
-import pkg from './package.json' assert { type: 'json' }
+import pkg from './package.json' with { type: 'json' }
 
 const extensions = ['.ts']
 
@@ -37,7 +38,7 @@ export default defineConfig([
       resolve({
         extensions,
       }),
-      typescript({ useTsconfigDeclarationDir: true }),
+      typescript({ typescript: ts, useTsconfigDeclarationDir: true }),
       commonjs(),
     ],
   },
@@ -58,7 +59,7 @@ export default defineConfig([
       resolve({
         extensions,
       }),
-      typescript({ tsconfigOverride: noDeclarationFiles }),
+      typescript({ typescript: ts, tsconfigOverride: noDeclarationFiles }),
       commonjs(),
     ],
   },

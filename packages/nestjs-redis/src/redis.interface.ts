@@ -1,4 +1,4 @@
-import { ModuleMetadata, Type } from '@nestjs/common/interfaces';
+import type { ModuleMetadata, Type } from '@nestjs/common';
 import { Redis, RedisOptions } from 'ioredis';
 export interface RedisOptionsFactory {
   createRedisModuleOptions(): Promise<RedisModuleOptions> | RedisModuleOptions;

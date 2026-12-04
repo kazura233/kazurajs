@@ -1,5 +1,5 @@
 import 'redux'
-import { createSlice as __createSlice, Draft, PayloadAction } from '@reduxjs/toolkit'
+import { createSlice as __createSlice, type Draft, type PayloadAction } from '@reduxjs/toolkit'
 
 export const createSlice = <T>(name: string, initialState: T) => {
   const __slice = __createSlice({

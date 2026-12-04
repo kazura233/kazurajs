@@ -250,8 +250,8 @@ importers:
   packages/komekko:
     dependencies:
       '@rollup/plugin-alias':
-        specifier: ^6.0.1
-        version: 6.0.1(rollup@4.69.3)
+        specifier: ^6.1.0
+        version: 6.1.0(rollup@4.69.3)
       '@rollup/plugin-commonjs':
         specifier: ^29.0.3
         version: 29.0.3(rollup@4.69.3)
@@ -3125,11 +3125,11 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@rollup/plugin-alias@6.0.1':
-    resolution: {integrity: sha512-08wjv2HEuyxIuriLELnksoX+so83XnJ5E4hbVeCHkWlwOcaRQaHYxpUTAplnZjrlh/l5mZgvH1itNC9kcTfTTA==}
+  '@rollup/plugin-alias@6.1.0':
+    resolution: {integrity: sha512-+h2c23iC1a6VOaEdRo0TmRy6KPGee7Az/zT87f+51+5cSQ5amcDEcUFOpLuWyxgtFxVim55edNe4WnrWrRFMnA==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      rollup: '>=4.0.0'
+      rollup: ^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -13235,7 +13235,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@rollup/plugin-alias@6.0.1(rollup@4.69.3)':
+  '@rollup/plugin-alias@6.1.0(rollup@4.69.3)':
     optionalDependencies:
       rollup: 4.69.3
 

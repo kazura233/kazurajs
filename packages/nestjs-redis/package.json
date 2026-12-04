@@ -31,7 +31,7 @@
     "@nestjs/common": "^12.6.3",
     "ioredis": "^6.1.1",
     "uuid": "^14.0.3",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "@nestjs/common": "^11.1.6"

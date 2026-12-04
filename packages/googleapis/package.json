@@ -39,6 +39,6 @@
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "node": ">=22.20.0"
+    "node": ">=26.2.0"
   }
 }

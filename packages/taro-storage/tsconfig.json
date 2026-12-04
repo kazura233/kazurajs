@@ -2,6 +2,7 @@
   "compilerOptions": {
     "target": "es2023",
     "lib": [
+      "DOM",
       "ES2023"
     ],
     "module": "Preserve",

@@ -200,8 +200,8 @@ importers:
   packages/googleapis:
     dependencies:
       '@googleapis/oauth2':
-        specifier: ^5.0.1
-        version: 5.0.1
+        specifier: ^10.0.1
+        version: 10.0.1
       google-auth-library:
         specifier: 10.9.1
         version: 10.9.1
@@ -2541,9 +2541,9 @@ packages:
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@googleapis/oauth2@5.0.1':
-    resolution: {integrity: sha512-C67lu327UqJJwjrDzw/6j3udYlBF9vJudv7CrZZAQW47Q1sVhvzAriQ1+MdIGIb0Aypv9IXsVaWya8jqJzjpQA==}
-    engines: {node: '>=12.0.0'}
+  '@googleapis/oauth2@10.0.1':
+    resolution: {integrity: sha512-qS5QaGqkaqWh3XUdaRKNxhz2SbwMIWIdDVg94Y2EF3xaIHmGzfKWoMicM1WcrkiDJKVM3TTEHgAFdyYmG0f5BQ==}
+    engines: {node: '>=22.0.0'}
 
   '@hapi/hoek@9.3.0':
     resolution: {integrity: sha512-/c6rf4UJlmHlC9b5BaNvzAcFv7HZ2QHaV0D4/HNlBdvFnvQq8RI4kYdhyPCl7Xj+oWvTWQ8ujhqS53LIgAe6KQ==}
@@ -12548,9 +12548,9 @@ snapshots:
 
   '@eslint/js@8.57.1': {}
 
-  '@googleapis/oauth2@5.0.1':
+  '@googleapis/oauth2@10.0.1':
     dependencies:
-      googleapis-common: 8.0.3
+      googleapis-common: 9.3.1
     transitivePeerDependencies:
       - supports-color
 

@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/http-client
 [npm-url]: https://www.npmjs.com/package/@kazura/http-client
-[size]: https://packagephobia.now.sh/badge?p=@kazura/http-client
+[size]: https://packagephobia.com/badge?p=@kazura/http-client
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/http-client
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -73,7 +73,7 @@ http.interceptors.request.use(
   (error) => {
     // 对请求错误做些什么
     return Promise.reject(error)
-  }
+  },
 )
 
 // 添加响应拦截器
@@ -85,7 +85,7 @@ http.interceptors.response.use(
   (error) => {
     // 对响应错误做点什么
     return Promise.reject(error)
-  }
+  },
 )
 ```
 
@@ -299,7 +299,7 @@ api.interceptors.response.use(
       window.location.href = '/login'
     }
     return Promise.reject(error)
-  }
+  },
 )
 
 export default api

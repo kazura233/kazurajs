@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/web-daemon
 [npm-url]: https://www.npmjs.com/package/@kazura/web-daemon
-[size]: https://packagephobia.now.sh/badge?p=@kazura/web-daemon
+[size]: https://packagephobia.com/badge?p=@kazura/web-daemon
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/web-daemon
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -41,7 +41,7 @@ const daemon = new WebDaemon(
     console.log('Task executed at index:', daemon.index)
     next()
   },
-  1000 // 执行间隔（毫秒）
+  1000, // 执行间隔（毫秒）
 )
 
 // 启动任务
@@ -64,7 +64,7 @@ const limitedDaemon = new WebDaemon(
     next()
   },
   1000,
-  5 // 最多执行5次
+  5, // 最多执行5次
 )
 
 limitedDaemon.start()
@@ -141,7 +141,7 @@ const pollingDaemon = new WebDaemon(
     }
     next()
   },
-  5000 // 每5秒轮询一次
+  5000, // 每5秒轮询一次
 )
 
 pollingDaemon.start()
@@ -160,7 +160,7 @@ const animationDaemon = new WebDaemon(
     next()
   },
   16, // 约60fps
-  100 // 执行100次
+  100, // 执行100次
 )
 
 animationDaemon.start()
@@ -179,7 +179,7 @@ const countdownDaemon = new WebDaemon(
     next()
   },
   1000,
-  10
+  10,
 )
 
 countdownDaemon.start()

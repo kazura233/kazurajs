@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/vite-config
 [npm-url]: https://www.npmjs.com/package/@kazura/vite-config
-[size]: https://packagephobia.now.sh/badge?p=@kazura/vite-config
+[size]: https://packagephobia.com/badge?p=@kazura/vite-config
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/vite-config
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

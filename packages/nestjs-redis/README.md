@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/nestjs-redis
 [npm-url]: https://www.npmjs.com/package/@kazura/nestjs-redis
-[size]: https://packagephobia.now.sh/badge?p=@kazura/nestjs-redis
+[size]: https://packagephobia.com/badge?p=@kazura/nestjs-redis
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/nestjs-redis
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

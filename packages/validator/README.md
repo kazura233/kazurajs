@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/validator
 [npm-url]: https://www.npmjs.com/package/@kazura/validator
-[size]: https://packagephobia.now.sh/badge?p=@kazura/validator
+[size]: https://packagephobia.com/badge?p=@kazura/validator
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/validator
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -154,7 +154,7 @@ isBase64('SGVsbG8=') // true
 
 // DataURL 检查
 isDataURL(
-  'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='
+  'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
 ) // true
 
 // MD5 检查

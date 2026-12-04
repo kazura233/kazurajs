@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/taro-storage
 [npm-url]: https://www.npmjs.com/package/@kazura/taro-storage
-[size]: https://packagephobia.now.sh/badge?p=@kazura/taro-storage
+[size]: https://packagephobia.com/badge?p=@kazura/taro-storage
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/taro-storage
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

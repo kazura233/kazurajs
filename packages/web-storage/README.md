@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/web-storage
 [npm-url]: https://www.npmjs.com/package/@kazura/web-storage
-[size]: https://packagephobia.now.sh/badge?p=@kazura/web-storage
+[size]: https://packagephobia.com/badge?p=@kazura/web-storage
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/web-storage
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -68,7 +68,7 @@ mapStorage.setItem(
   new Map([
     ['theme', 'dark'],
     ['language', 'en'],
-  ])
+  ]),
 )
 
 // 存储 Set

@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/ocr
 [npm-url]: https://www.npmjs.com/package/@kazura/ocr
-[size]: https://packagephobia.now.sh/badge?p=@kazura/ocr
+[size]: https://packagephobia.com/badge?p=@kazura/ocr
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/ocr
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -45,9 +45,7 @@ console.log(text)
 ```typescript
 import { Ocr, MODEL_TYPE, CHARSET_RANGE } from '@kazura/ocr'
 
-const ocr = Ocr.create()
-  .setOcrMode(MODEL_TYPE.OCR_BETA)
-  .setRanges(CHARSET_RANGE.NUMBER) // 或自定义字符串，限定识别字符集
+const ocr = Ocr.create().setOcrMode(MODEL_TYPE.OCR_BETA).setRanges(CHARSET_RANGE.NUMBER) // 或自定义字符串，限定识别字符集
 
 const text = await ocr.classification('/path/to/captcha.png')
 ```
@@ -67,9 +65,7 @@ const boxes = await ocr.detection('/path/to/image.png')
 ```typescript
 import { Ocr } from '@kazura/ocr'
 
-const ocr = Ocr.create()
-  .setPath('/path/to/onnx/models')
-  .enableDebug()
+const ocr = Ocr.create().setPath('/path/to/onnx/models').enableDebug()
 
 await ocr.classification('/path/to/image.png')
 ```
@@ -90,15 +86,15 @@ class Ocr extends DdddOcr {
 
 实例方法（与上游一致，链式调用返回 `this`）：
 
-| 方法 | 说明 |
-| --- | --- |
-| `setPath(root: string)` | 设置 ONNX 模型根目录 |
-| `setOcrMode(mode: MODEL_TYPE)` | 使用 `MODEL_TYPE.OCR` 或 `MODEL_TYPE.OCR_BETA` |
-| `setRanges(charsetRange: CHARSET_RANGE \| string)` | 限制输出字符集；字符串表示允许出现的每个字符 |
-| `setLogSeverityLevel(level)` | ONNX Runtime 日志级别 |
-| `enableDebug()` | 开启调试（含调试目录准备） |
-| `classification(url: string)` | 对图片做 OCR，返回识别文本 `Promise<string>` |
-| `detection(url: string)` | 目标检测，返回 `Promise<number[][]>` |
+| 方法                                               | 说明                                           |
+| -------------------------------------------------- | ---------------------------------------------- |
+| `setPath(root: string)`                            | 设置 ONNX 模型根目录                           |
+| `setOcrMode(mode: MODEL_TYPE)`                     | 使用 `MODEL_TYPE.OCR` 或 `MODEL_TYPE.OCR_BETA` |
+| `setRanges(charsetRange: CHARSET_RANGE \| string)` | 限制输出字符集；字符串表示允许出现的每个字符   |
+| `setLogSeverityLevel(level)`                       | ONNX Runtime 日志级别                          |
+| `enableDebug()`                                    | 开启调试（含调试目录准备）                     |
+| `classification(url: string)`                      | 对图片做 OCR，返回识别文本 `Promise<string>`   |
+| `detection(url: string)`                           | 目标检测，返回 `Promise<number[][]>`           |
 
 路径 `url` 一般为本地图片文件的绝对或相对路径（与 `ddddocr-node` 行为一致）。
 

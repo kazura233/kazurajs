@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/react-hooks
 [npm-url]: https://www.npmjs.com/package/@kazura/react-hooks
-[size]: https://packagephobia.now.sh/badge?p=@kazura/react-hooks
+[size]: https://packagephobia.com/badge?p=@kazura/react-hooks
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/react-hooks
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -116,7 +116,7 @@ function useQuery(): URLSearchParams
 
 ```typescript
 function useSwitch(
-  defaultValue?: boolean
+  defaultValue?: boolean,
 ): [boolean, { on: () => void; off: () => void; toggle: () => void }]
 ```
 

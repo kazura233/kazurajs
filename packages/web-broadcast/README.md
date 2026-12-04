@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/web-broadcast
 [npm-url]: https://www.npmjs.com/package/@kazura/web-broadcast
-[size]: https://packagephobia.now.sh/badge?p=@kazura/web-broadcast
+[size]: https://packagephobia.com/badge?p=@kazura/web-broadcast
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/web-broadcast
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

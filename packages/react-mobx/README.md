@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/react-mobx
 [npm-url]: https://www.npmjs.com/package/@kazura/react-mobx
-[size]: https://packagephobia.now.sh/badge?p=@kazura/react-mobx
+[size]: https://packagephobia.com/badge?p=@kazura/react-mobx
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/react-mobx
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -137,7 +137,7 @@ const MobxInactiveProvider: React.FC<React.PropsWithChildren<MobxProviderProps>>
 
 ```typescript
 function useStore<TInput = any, TResult = TInput>(
-  typeOrToken: Type<TInput> | string | symbol
+  typeOrToken: Type<TInput> | string | symbol,
 ): TResult
 ```
 

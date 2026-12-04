@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/common
 [npm-url]: https://www.npmjs.com/package/@kazura/common
-[size]: https://packagephobia.now.sh/badge?p=@kazura/common
+[size]: https://packagephobia.com/badge?p=@kazura/common
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/common
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

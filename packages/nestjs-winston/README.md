@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/nestjs-winston
 [npm-url]: https://www.npmjs.com/package/@kazura/nestjs-winston
-[size]: https://packagephobia.now.sh/badge?p=@kazura/nestjs-winston
+[size]: https://packagephobia.com/badge?p=@kazura/nestjs-winston
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/nestjs-winston
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

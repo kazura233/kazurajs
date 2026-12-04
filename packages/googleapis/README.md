@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/googleapis
 [npm-url]: https://www.npmjs.com/package/@kazura/googleapis
-[size]: https://packagephobia.now.sh/badge?p=@kazura/googleapis
+[size]: https://packagephobia.com/badge?p=@kazura/googleapis
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/googleapis
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

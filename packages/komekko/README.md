@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/komekko
 [npm-url]: https://www.npmjs.com/package/@kazura/komekko
-[size]: https://packagephobia.now.sh/badge?p=@kazura/komekko
+[size]: https://packagephobia.com/badge?p=@kazura/komekko
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/komekko
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

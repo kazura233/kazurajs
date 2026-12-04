@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/react-toolkit
 [npm-url]: https://www.npmjs.com/package/@kazura/react-toolkit
-[size]: https://packagephobia.now.sh/badge?p=@kazura/react-toolkit
+[size]: https://packagephobia.com/badge?p=@kazura/react-toolkit
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/react-toolkit
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -101,7 +101,7 @@ export { Input }
 ```typescript
 function defineFunctionComponent<P = {}>(
   render: FC<P>,
-  options?: IFunctionComponentOptions<P>
+  options?: IFunctionComponentOptions<P>,
 ): MemoExoticComponent<FC<P>> | FC<P>
 ```
 
@@ -126,7 +126,7 @@ function defineFunctionComponent<P = {}>(
 ```typescript
 function defineForwardRefRenderFunction<T, P = {}>(
   render: ForwardRefRenderFunction<T, PropsWithoutRef<P>>,
-  options?: IForwardRefRenderFunctionOptions<PropsWithoutRef<P> & RefAttributes<T>>
+  options?: IForwardRefRenderFunctionOptions<PropsWithoutRef<P> & RefAttributes<T>>,
 ): ForwardRefExoticComponent<PropsWithoutRef<P> & RefAttributes<T>>
 ```
 

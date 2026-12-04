@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/react-store
 [npm-url]: https://www.npmjs.com/package/@kazura/react-store
-[size]: https://packagephobia.now.sh/badge?p=@kazura/react-store
+[size]: https://packagephobia.com/badge?p=@kazura/react-store
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/react-store
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE
@@ -112,11 +112,11 @@ function UserProfile() {
 ```typescript
 function createSlice<T>(
   name: string,
-  initialState: T
+  initialState: T,
 ): {
   reducer: Reducer<T>
   action: <Handel extends (...args: any[]) => Partial<T> | ((state: T) => Partial<T> | void)>(
-    handel: Handel
+    handel: Handel,
   ) => (...args: Parameters<Handel>) => PayloadAction<(state: T) => T | void>
 }
 ```
@@ -190,7 +190,7 @@ export const todoActions = {
   })),
   toggleTodo: action((id: number) => (state) => ({
     todos: state.todos.map((todo) =>
-      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo,
     ),
   })),
   removeTodo: action((id: number) => (state) => ({

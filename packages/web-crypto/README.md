@@ -1,6 +1,6 @@
 [npm]: https://img.shields.io/npm/v/@kazura/web-crypto
 [npm-url]: https://www.npmjs.com/package/@kazura/web-crypto
-[size]: https://packagephobia.now.sh/badge?p=@kazura/web-crypto
+[size]: https://packagephobia.com/badge?p=@kazura/web-crypto
 [size-url]: https://packagephobia.now.sh/result?p=@kazura/web-crypto
 [license]: https://img.shields.io/badge/License-MIT-blue
 [license-url]: https://github.com/kazura233/kazurajs/blob/master/LICENSE

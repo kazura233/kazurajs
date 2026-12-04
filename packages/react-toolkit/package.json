@@ -1,6 +1,6 @@
 {
   "name": "@kazura/react-toolkit",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "react toolkit",
   "keywords": [
     "react",
@@ -43,8 +43,8 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "peerDependencies": {
-    "react": ">=18.3.1",
-    "react-dom": ">=18.3.1"
+    "react": ">=19.3.1",
+    "react-dom": ">=19.3.1"
   },
   "dependencies": {},
   "devDependencies": {

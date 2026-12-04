@@ -1,6 +1,6 @@
 {
   "name": "@kazura/web-postmsg",
-  "version": "2.1.1",
+  "version": "3.0.0",
   "description": "web-postmsg",
   "keywords": [
     "postMessage"
@@ -43,10 +43,10 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "peerDependencies": {
-    "@kazura/web-util": ">=2.5.1"
+    "@kazura/web-util": ">=3.0.0"
   },
   "dependencies": {
-    "@kazura/web-util": "^2.5.1"
+    "@kazura/web-util": "^3.0.0"
   },
   "devDependencies": {
     "komekko": "workspace:*",

@@ -1,6 +1,6 @@
 {
   "name": "@kazura/web-broadcast",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "description": "web-broadcast",
   "keywords": [
     "broadcast"
@@ -43,10 +43,10 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "peerDependencies": {
-    "@kazura/web-util": ">=2.5.1"
+    "@kazura/web-util": ">=3.0.0"
   },
   "dependencies": {
-    "@kazura/web-util": "^2.5.1"
+    "@kazura/web-util": "^3.0.0"
   },
   "devDependencies": {
     "komekko": "workspace:*",

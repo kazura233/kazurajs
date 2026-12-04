@@ -541,8 +541,8 @@ importers:
   packages/postmsg-builder:
     dependencies:
       '@kazura/web-postmsg':
-        specifier: ^2.1.1
-        version: 2.1.1(@kazura/web-util@2.5.1)
+        specifier: ^3.0.0
+        version: 3.0.0(@kazura/web-util@3.0.0)
     devDependencies:
       komekko:
         specifier: workspace:*
@@ -560,8 +560,8 @@ importers:
   packages/react-hooks:
     dependencies:
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
     devDependencies:
       '@types/react':
         specifier: ^19.3.3
@@ -844,8 +844,8 @@ importers:
   packages/web-broadcast:
     dependencies:
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
     devDependencies:
       komekko:
         specifier: workspace:*
@@ -908,8 +908,8 @@ importers:
   packages/web-postmsg:
     dependencies:
       '@kazura/web-util':
-        specifier: ^2.5.1
-        version: 2.5.1
+        specifier: ^3.0.0
+        version: 3.0.0
     devDependencies:
       komekko:
         specifier: workspace:*
@@ -2872,15 +2872,15 @@ packages:
     resolution: {integrity: sha512-ZjJ2qXcJr8V7jZ4DUyEJP9TiiJKjPsHmheKXF5GZvWwqcT1rPi8NVgFQyFYLC+VkhKRwZgk42+QmHJtf/AXP3g==}
     engines: {node: '>=20.13.1'}
 
-  '@kazura/web-postmsg@2.1.1':
-    resolution: {integrity: sha512-bLuWueV/iy2bpiSAIGdnazeSONcyY9fimLo4u2Gi7scpzGNofwyPU1bo8/wpQF4kHuHdrb670ZXK7abtINLHCQ==}
-    engines: {node: '>=22.20.0'}
+  '@kazura/web-postmsg@3.0.0':
+    resolution: {integrity: sha512-E4CvC+AXIK+7xka1xz+2+g2LNaqlpQN7bAwGKNtf3GkyMn7raE0ye6zI8eB0rP8lk90rIy+HI5BSYN1ZmulboA==}
+    engines: {node: '>=26.2.0'}
     peerDependencies:
-      '@kazura/web-util': '>=2.5.1'
+      '@kazura/web-util': '>=3.0.0'
 
-  '@kazura/web-util@2.5.1':
-    resolution: {integrity: sha512-5ibKKz8TrlDAIbh5zbgwFMeKHxPU4xtGv0kwDXQgK4Z0bi2mWViW9IExu641MyOXsd3tkj09FpVVC3esZQoeXg==}
-    engines: {node: '>=22.18.0'}
+  '@kazura/web-util@3.0.0':
+    resolution: {integrity: sha512-BCwcfG3C93DqchnoFzTZRVa2UZi0hjWWZkPW+1bweFCjmSOT3k0GlQgFTDFvUjjyG4TkKqlRHP9hj6O+aKyWrg==}
+    engines: {node: '>=26.2.0'}
 
   '@keyv/bigmap@1.3.1':
     resolution: {integrity: sha512-WbzE9sdmQtKy8vrNPa9BRnwZh5UF4s1KTmSK0KUVLo3eff5BlQNNWDnFOouNpKfPKDnms9xynJjsMYjMaT/aFQ==}
@@ -3937,9 +3937,6 @@ packages:
   '@types/archiver@8.0.0':
     resolution: {integrity: sha512-YpXPbEuv9+eUIPPQWUPahj3cvs9isWRuF+J4z+KbdYVDO3rWorWQFxUVHnwPu2AgKwvgpki5F2VMX0Xx+mX45A==}
 
-  '@types/big.js@6.2.2':
-    resolution: {integrity: sha512-e2cOW9YlVzFY2iScnGBBkplKsrn2CsObHQ2Hiw4V1sSyiGbgWL8IyqE3zFi1Pt5o1pdAtYkDAIsF3KKUPjdzaA==}
-
   '@types/big.js@7.0.0':
     resolution: {integrity: sha512-WfAGp7IbJvyB8EmWK4tJD24rJRAL6uVbw3LV/hJntFNam+os9KWKj0PzXo8rRRpjupYK8U0M8FoBB8dBhWF2dg==}
 
@@ -4127,9 +4124,6 @@ packages:
 
   '@types/use-sync-external-store@0.0.6':
     resolution: {integrity: sha512-zFDAD+tlpf2r4asuHEj0XH6pY6i0g5NeAHPn+15wk3BV6JA69eERFXC1gyGThDkVa1zCyKr5jox1+2LbV/AMLg==}
-
-  '@types/uuid@10.0.0':
-    resolution: {integrity: sha512-7gqG38EyHgyP1S+7+xomFtL+ZNHcKv6DwNaCZmJmo1vgMugyF3TCnXVg4t1uk89mLNwnLtnY3TpOpCOyp1/xHQ==}
 
   '@types/validator@13.15.11':
     resolution: {integrity: sha512-Hpk1k5wmmbVyQSJMDrr6p0BAoXEXQGwrruN6XIINxbN2EAK5RKhajZSWs3xqSSfU4+i/NhtF3EzlHE+KQt6n0Q==}
@@ -5020,9 +5014,6 @@ packages:
   copy-text-to-clipboard@3.2.2:
     resolution: {integrity: sha512-T6SqyLd1iLuqPA90J5N4cTalrtovCySh58iiZDGJ6FGznbclKh4UI+FGacQSgFzwKG77W7XT5gwbVEbd9cIH1A==}
     engines: {node: '>=12'}
-
-  copy-to-clipboard@3.3.3:
-    resolution: {integrity: sha512-2KV8NhB5JqC3ky0r9PMCAZKbUHSwtEo4CwCs0KXgruG43gX5PMqDEBbVU4OUzw2MuAWUfsuFmWvEKG5QRfSnJA==}
 
   copy-to-clipboard@4.0.2:
     resolution: {integrity: sha512-gklSft7IuhriZKHKpuoA1fpJSLPNgvUMWMo5BlnzAJm0zNKnznoSv23IjtNqclx8eKi6ZcdvFFzYEER/+U1LoQ==}
@@ -8595,9 +8586,6 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  toggle-selection@1.0.6:
-    resolution: {integrity: sha512-BiZS+C1OS8g/q2RRbJmy59xpyghNBqrr6k5L/uKBGRsTfxmu3ffiRnd8mlGPUVayg8pvfi5urfnu8TU7DVOkLQ==}
-
   toidentifier@1.0.1:
     resolution: {integrity: sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==}
     engines: {node: '>=0.6'}
@@ -8806,10 +8794,6 @@ packages:
   utils-merge@1.0.1:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
-
-  uuid@11.1.1:
-    resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
-    hasBin: true
 
   uuid@14.0.3:
     resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
@@ -12118,23 +12102,22 @@ snapshots:
     dependencies:
       '@kazura/common': 0.0.1
 
-  '@kazura/web-postmsg@2.1.1(@kazura/web-util@2.5.1)':
+  '@kazura/web-postmsg@3.0.0(@kazura/web-util@3.0.0)':
     dependencies:
-      '@kazura/web-util': 2.5.1
+      '@kazura/web-util': 3.0.0
 
-  '@kazura/web-util@2.5.1':
+  '@kazura/web-util@3.0.0':
     dependencies:
       '@kazura/common': 0.0.1
       '@kazura/validator': 0.0.1
-      '@types/big.js': 6.2.2
+      '@types/big.js': 7.0.0
       '@types/file-saver': 2.0.7
-      '@types/uuid': 10.0.0
       big.js: 7.0.1
-      copy-to-clipboard: 3.3.3
+      copy-to-clipboard: 4.0.2
       dayjs: 1.11.23
       dompurify: 3.5.1
       file-saver: 2.0.5
-      uuid: 11.1.1
+      uuid: 14.0.3
 
   '@keyv/bigmap@1.3.1(keyv@5.6.0)':
     dependencies:
@@ -13096,8 +13079,6 @@ snapshots:
       '@types/node': 26.6.11
       '@types/readdir-glob': 1.1.5
 
-  '@types/big.js@6.2.2': {}
-
   '@types/big.js@7.0.0': {}
 
   '@types/body-parser@2.2.0':
@@ -13304,8 +13285,6 @@ snapshots:
       '@types/node': 26.6.11
 
   '@types/use-sync-external-store@0.0.6': {}
-
-  '@types/uuid@10.0.0': {}
 
   '@types/validator@13.15.11': {}
 
@@ -14173,10 +14152,6 @@ snapshots:
   cookie@0.7.2: {}
 
   copy-text-to-clipboard@3.2.2: {}
-
-  copy-to-clipboard@3.3.3:
-    dependencies:
-      toggle-selection: 1.0.6
 
   copy-to-clipboard@4.0.2: {}
 
@@ -18431,8 +18406,6 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  toggle-selection@1.0.6: {}
-
   toidentifier@1.0.1: {}
 
   token-types@6.2.0:
@@ -18657,8 +18630,6 @@ snapshots:
   utility-types@3.11.0: {}
 
   utils-merge@1.0.1: {}
-
-  uuid@11.1.1: {}
 
   uuid@14.0.3: {}
 

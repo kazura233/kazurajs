@@ -1,6 +1,6 @@
 {
   "name": "@kazura/react-store",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "react-store",
   "keywords": [
     "react",
@@ -47,7 +47,7 @@
   },
   "peerDependencies": {
     "redux": ">=5.0.1",
-    "@reduxjs/toolkit": ">=2.9.0"
+    "@reduxjs/toolkit": ">=2.16.0"
   },
   "dependencies": {
     "redux": "^5.0.1",

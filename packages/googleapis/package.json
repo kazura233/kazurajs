@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@googleapis/oauth2": "^10.0.1",
-    "google-auth-library": "10.9.1",
+    "google-auth-library": "11.3.4",
     "googleapis-common": "^9.3.1"
   },
   "devDependencies": {

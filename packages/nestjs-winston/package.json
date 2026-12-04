@@ -30,7 +30,7 @@
   "devDependencies": {
     "@nestjs/common": "^12.6.3",
     "winston": "^3.19.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "@nestjs/common": "^11.1.6"

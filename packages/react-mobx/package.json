@@ -56,7 +56,7 @@
     "komekko": "workspace:*",
     "rimraf": "^6.1.4",
     "tslib": "^2.9.1",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "npmName": "@kazura/react-mobx",
   "publishConfig": {

@@ -50,7 +50,7 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@types/react": "^19.3.1",
+    "@types/react": "^19.3.3",
     "mobx": "^6.16.1",
     "react": "^19.3.1",
     "komekko": "workspace:*",

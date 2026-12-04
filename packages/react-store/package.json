@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "redux": "^5.0.1",
-    "@reduxjs/toolkit": "^2.15.0"
+    "@reduxjs/toolkit": "^2.16.0"
   },
   "devDependencies": {
     "komekko": "workspace:*",

@@ -27,3 +27,4 @@ yarn.lock
 
 .claude
 .pnpm-store
+.playwright-mcp

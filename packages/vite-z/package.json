@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "ts-morph": "^28.0.0",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "devDependencies": {
     "komekko": "workspace:*",

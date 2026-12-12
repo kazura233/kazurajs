@@ -43,7 +43,7 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "dependencies": {
-    "@babel/runtime": "^8.1.5"
+    "@babel/runtime": "^8.1.7"
   },
   "devDependencies": {
     "komekko": "workspace:*",

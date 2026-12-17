@@ -50,11 +50,11 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "mobx": "^7.1.8",
     "react": "^19.3.1",
     "komekko": "workspace:*",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "tslib": "^2.9.1",
     "typescript": "^7.0.2"
   },

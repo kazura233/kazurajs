@@ -47,7 +47,7 @@
     "komekko": "workspace:*",
     "rimraf": "^6.1.5",
     "tslib": "^2.9.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "npmName": "@kazura/vite-config",
   "publishConfig": {

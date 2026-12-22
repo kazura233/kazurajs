@@ -28,9 +28,9 @@
     "build": "rm -rf dist && tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@nestjs/common": "^12.7.2",
+    "@nestjs/common": "^12.7.4",
     "winston": "^3.19.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "@nestjs/common": "^12.6.3"

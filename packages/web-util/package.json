@@ -101,15 +101,15 @@
     "big.js": "^7.0.1",
     "copy-to-clipboard": "^4.0.2",
     "dayjs": "^1.11.23",
-    "dompurify": "^3.5.1",
+    "dompurify": "^3.5.2",
     "file-saver": "^2.0.5",
     "uuid": "^14.0.3"
   },
   "devDependencies": {
     "komekko": "workspace:*",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "tslib": "^2.9.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "npmName": "@kazura/web-util",
   "publishConfig": {

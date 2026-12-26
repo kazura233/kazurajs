@@ -51,7 +51,7 @@
   "dependencies": {},
   "devDependencies": {
     "@types/react": "^19.3.4",
-    "mobx": "^7.1.8",
+    "mobx": "^7.1.9",
     "react": "^19.3.1",
     "komekko": "workspace:*",
     "rimraf": "^6.1.6",

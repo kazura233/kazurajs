@@ -53,7 +53,7 @@
     "build:debug": "DEBUG=komekko:* pnpm clean && komekko"
   },
   "dependencies": {
-    "ts-morph": "^28.0.0",
+    "ts-morph": "^29.1.1",
     "vite": "^8.4.5"
   },
   "devDependencies": {
